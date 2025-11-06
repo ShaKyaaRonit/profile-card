@@ -1,0 +1,140 @@
+*{
+  background-color: #302a2a;
+  color: #f3dede;
+  font-family:'Times New Roman', Times, serif
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100px;
+  background-color: transparent;
+}
+
+.cards-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+  padding: 24px;
+  min-height: 100vh;
+}
+
+.Profile-card {
+  background-color: #473636;
+  margin: 0; /* gap controlled by body */
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+}
+.Profile-card *{
+  background-color: transparent;
+}
+.profileimg{
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden; 
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+}
+
+.profileimg img{
+  width: calc(100% - 12px); 
+  height: calc(100% - 12px);
+  object-fit: cover; 
+  display: block;
+  border-radius: 50%;
+}
+
+img.profileimg{
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+.profileimg.small, img.profileimg.small{
+  width: 50px;
+  height: 50px;
+}
+.bottom{
+  margin-top: 20px;
+  padding: 5px;
+  background-color: transparent;
+}
+.bottom button{
+  background-color: transparent;
+  border: 1px solid #b4a0a0;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.bottom button:hover {
+  border: 1px solid #f0eded;
+}
+.Navi {
+  width: 100%;
+  background-color: #473636;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+.Navi h2 {
+  color: #f3dede;
+  margin: 0;
+}
+
+.Navi ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.Navi ul li a {
+  color: #f3dede;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hide menu icon on desktop */
+.menu-toggle {
+  display: none;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .Navi ul {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    flex-direction: column;
+    background-color: #473636;
+    padding: 12px;
+    border-radius: 0 0 12px 12px;
+    gap: 12px;
+  }
+
+  .Navi ul.open {
+    display: flex;
+  }
+}
